@@ -1,8 +1,8 @@
 # 2018-05-04
 ## Vad har jag gjort idag?
-* Jag har gjort klart om oss och jobb sidan, och jag la till en statisk header.
+* Jag har gjort klart om oss och jobb sidan, och jag la till en statisk header och gjorde den fett frän.
 ## Vad var svårt idag?
-* Att komma på hur jag skulle använda Javascript på rätt sätt så att det funkar, men det löste sig när jag kom på att jag hade gjort det innan.
+* Att komma på hur jag skulle använda Javascript på rätt sätt så att det funkar, men det löste sig när jag kom på att jag hade gjort det innan. Det var också svårt att komma på hur jag skulle göra för att den skulle se snygg ut.
 ## Vad ska jag nästa gång?
 * Göra klart meny sidan och böra desktop anpassa.
 
