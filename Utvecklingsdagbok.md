@@ -1,3 +1,11 @@
+# 2018-05-04
+## Vad har jag gjort idag?
+* Jag har gjort klart om oss och jobb sidan, och jag la till en statisk header.
+## Vad var svårt idag?
+* Att komma på hur jag skulle använda Javascript på rätt sätt så att det funkar, men det löste sig när jag kom på att jag hade gjort det innan.
+## Vad ska jag nästa gång?
+* Göra klart meny sidan och böra desktop anpassa.
+
 # 2018-04-27
 ## Vad har jag gjort idag?
 * Jag bytte från donken till max och gjorde klart start.
