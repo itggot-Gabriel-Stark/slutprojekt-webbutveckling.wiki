@@ -1,6 +1,6 @@
 ## **1. Idebeskrivning** 
-* Det ska vara en en app där man kan kolla på menyn till McDonalds. Man ska också kunna hitta allmän information.
-* Det ska finnas en startsida. Det ska finnas en meny sida. Det ska finnas en om oss sida. Det ska finnas en "Gör Donken" sida.
+* Det ska vara en en app där man kan kolla på menyn till Max. Man ska också kunna hitta allmän information.
+* Det ska finnas en startsida. Det ska finnas en meny sida. Det ska finnas en om oss sida. Det ska finnas en jobba hos oss sida.
 
 ## **2. Skisser**
 
