@@ -1,10 +1,19 @@
+# 2018-05-16
+## Vad har jag gjort idag?
+* Jag har gjort klart meny sidan, och med det så är sidan klar för mobilanpassning.
+## Vad var svårt idag?
+* Idag gick allt väldigt smidigt, så inget jobbigt idag. :)
+## Vad ska jag nästa gång?
+* Desktop anpassa, vilket jag borde hinna. Efter det ska jag få feedback.
+
+
 # 2018-05-04
 ## Vad har jag gjort idag?
 * Jag har gjort klart om oss och jobb sidan, och jag la till en statisk header och gjorde den fett frän.
 ## Vad var svårt idag?
 * Att komma på hur jag skulle använda Javascript på rätt sätt så att det funkar, men det löste sig när jag kom på att jag hade gjort det innan. Det var också svårt att komma på hur jag skulle göra för att den skulle se snygg ut.
 ## Vad ska jag nästa gång?
-* Göra klart meny sidan och böra desktop anpassa.
+* Göra klart meny sidan och börja desktop anpassa.
 
 # 2018-04-27
 ## Vad har jag gjort idag?
