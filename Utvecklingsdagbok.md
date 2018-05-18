@@ -1,3 +1,12 @@
+# 2018-05-18
+## Vad har jag gjort idag?
+* Jag har gjort klart hela sidan.
+## Vad var svårt idag?
+* Att göra själva anpassningen då jag sprang in i lite problem med det mesta. Men när jag kom på problemet löste det sig.
+## Vad ska jag nästa gång?
+* Lämna in.
+
+
 # 2018-05-16
 ## Vad har jag gjort idag?
 * Jag har gjort klart meny sidan, och med det så är sidan klar för mobilanpassning.
