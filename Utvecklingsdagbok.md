@@ -1,3 +1,12 @@
+# 2018-05-25
+## Vad har jag gjort idag?
+* Jag la in en font (roboto).
+## Vad var svårt idag?
+* Inget.
+## Vad ska jag nästa gång?
+* Kanske kompletera.
+
+
 # 2018-05-18
 ## Vad har jag gjort idag?
 * Jag har gjort klart hela sidan.
